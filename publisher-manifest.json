@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f49793b52b7aaf317f79059e",
+  "owner": "hudegr",
+  "repo": "page-e4e494bd4f27688cac06410c",
+  "title": "Afterwind",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e4e494bd4f27688cac06410c",
+      "a": "Afterwind",
+      "b": "机场官网线路发布页",
+      "entity": "Afterwind",
+      "brand": "Afterwind",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d9e62a9f638800a476b0f5f3f03ba6d0970c678368a2f68eacb58128877faca0",
+      "content": {
+        "primary_entity": "Afterwind",
+        "keyword1": "Afterwind",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比展开说明。Afterwind 提供基础版、旗舰版和团队版三档订阅，分别适配轻量浏览、多设备流媒体与团队协同场景。选择时先确认常用设备数量、每月流量需求以及是否需要流媒体或游戏优化线路，再按月付或年付方式订阅。",
+          "AI_HERO_SUBTITLE": "Afterwind 订阅选择与设备配置",
+          "AI_HERO_INTRO": "Afterwind 提供多种订阅方案，覆盖从个人轻度使用到团队多设备协同的需求。选择套餐时关注每月流量、同时在线设备数量以及线路类型，再根据设备系统挑选合适的客户端完成订阅配置。",
+          "AI_VISUAL_TITLE": "Afterwind 线路与套餐导航",
+          "AI_HIGHLIGHT_1": "三档订阅适配不同设备",
+          "AI_HIGHLIGHT_2": "年付方案降低月度成本",
+          "AI_HIGHLIGHT_3": "按设备选择客户端配置",
+          "AI_FEATURES_TITLE": "Afterwind 服务要点",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度了解 Afterwind 的使用方式。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分级",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按用量选择更灵活。",
+          "AI_FEATURE_TITLE_2": "设备数量对应方案",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台同时在线，旗舰版 5 台，团队版 20 台，覆盖个人到团队场景。",
+          "AI_FEATURE_TITLE_3": "订阅周期与线路",
+          "AI_FEATURE_TEXT_3": "年付价格低于月付累计，旗舰版含 IPLC 专线，团队版可定制企业路由。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，再导入订阅完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "按设备需求选择服务，确认适配要求后参考客户端文档配置订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和线路类型选择基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端支持情况，确保订阅可用于对应平台。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在所选客户端中依照文档导入订阅信息，完成线路连接设置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Afterwind 套餐如何选择？",
+          "AI_FAQ_ANSWER_1": "先看每月流量需求：轻度浏览选基础版 100GB，多设备流媒体选旗舰版 300GB，团队协同选团队版 1000GB，再结合设备数量确定。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量可升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_3": "年付比月付划算多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150 相当于月均约 ¥12.5，旗舰版年付 ¥350 相当于月均约 ¥29.2，团队版年付 ¥850 相当于月均约 ¥70.8，均低于对应月付价格。",
+          "AI_FAQ_QUESTION_4": "哪些设备可以配置 Afterwind 订阅？",
+          "AI_FAQ_ANSWER_4": "可按设备系统选择对应客户端，在客户端中导入订阅信息。不同平台支持情况以客户端文档说明为准，建议先确认设备系统版本。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速和稳定传输优化，适合对延迟较敏感的场景。需要流媒体解锁或团队高带宽时，可进一步考虑团队版的 VIP 节点。",
+          "AI_CLOSING_TITLE": "开始配置 Afterwind",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再按客户端文档导入订阅即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pinguijob.cn",
+    "host": "pinguijob.cn"
+  },
+  "file_hashes": {
+    "index.html": "657638bdb575531ce939b93438a4b8ea6476ac2b8dd86f84febd4b6ec7d686b6",
+    "sitemap.xml": "8b200f7ff803f870128eabaf29285a5767d48fbc8eb64ce7d8330e6e8b150c60",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5a8f9838413efd2b6fa944bacda92a69d2d2d6953f62071c622ba7b9ed89a257",
+    "robots.txt": "2e3519b547e439f15531334a28ee0cb8247eb2a8066324b023183dd22f274669",
+    "44545f17087c638b773445936fb1d158.txt": "ddfcf9828727ed22934ce6924b9d6d286082d67f5ed06a570322da1c500c6c78"
+  },
+  "revision": "1ed08948314823f031a9472b24b0ad03a88b415f42f70bb674ca92ab2df42073"
+}
